@@ -5,7 +5,7 @@ Welcome to Android tutorial Intermediate samples
 I'm going to publish some Intermediate Android project in this repository. I hope you like them.
 
 
-[1 - CountDownTimer Demo](https://github.com/mahmood-ghaem/AndroidTutorialSamples_Intermediate/wiki/01-CountDownTimer-Demo)
+[1 - CountDownTimer Demo](https://github.com/mahmood-ghaem/AndroidTutorialSamples_Intermediate/wiki/1-CountDownTimer-Demo)
 
 
 I would be happy to know your feedback and help me to develop these examples.
