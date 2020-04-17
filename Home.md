@@ -9,6 +9,8 @@ I'm going to publish some Intermediate Android project in this repository. I hop
 
 [2 - BrainTrainer](https://github.com/mahmood-ghaem/AndroidTutorialSamples_Intermediate/wiki/2-Brain-Trainer)
 
+[3 - Guess Cities](https://github.com/mahmood-ghaem/AndroidTutorialSamples_Intermediate/wiki/3-Guess-Cities)
+
 I would be happy to know your feedback and help me to develop these examples.
 
 Good luck!
