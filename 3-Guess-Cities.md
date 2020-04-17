@@ -21,4 +21,4 @@
  */
 ```
 
-[You can see Java code here...](https://github.com/mahmood-ghaem/AndroidTutorialSamples_Intermediate/blob/master/GuessCities/app/src/main/java/nl/mahmood/braintrainer/MainActivity.java)
+[You can see Java code here...](https://github.com/mahmood-ghaem/AndroidTutorialSamples_Intermediate/blob/master/GuessCities/app/src/main/java/nl/mahmood/guesscities/MainActivity.java)
