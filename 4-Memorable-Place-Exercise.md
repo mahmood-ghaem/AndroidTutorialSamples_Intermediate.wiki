@@ -19,4 +19,4 @@
  */
 ```
 
-[You can see Java code here...](https://github.com/mahmood-ghaem/AndroidTutorialSamples_Intermediate/blob/master/MemorablePlaceExercise/app/src/main/java/nl/mahmood/MemorablePlaceExercise/MainActivity.java)
+[You can see Java code here...](https://github.com/mahmood-ghaem/AndroidTutorialSamples_Intermediate/tree/master/MemorablePlaceExercise/app/src/main/java/nl/mahmood/memorableplaceexercise)
