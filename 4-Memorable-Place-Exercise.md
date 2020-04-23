@@ -5,7 +5,8 @@
 ```java
 /**
  * TODO (1) input your google map key here you can get from google
- * TODO (2) input your openweathermap API key here you can get free from www.openweathermap.org
+ * TODO (2) input your openweathermap API key here you can get free from 
+			www.openweathermap.org
  * TODO (3) set uses permissions
  * 4 - create FileHelper, ImageDownloader, LocationHandler, LocationResultListener classes
  *      you can get information about LocationHandler, LocationResultListener from this link:
