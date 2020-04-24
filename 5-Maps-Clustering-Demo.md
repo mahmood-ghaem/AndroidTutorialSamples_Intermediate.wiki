@@ -13,4 +13,4 @@
  */
 ```
 
-[You can see Java code here...](https://github.com/mahmood-ghaem/AndroidTutorialSamples_Intermediate/tree/master/MapsClusteringDemo/app/src/main/java/nl/mahmood/MapsClusteringDemo)
+[You can see Java code here...](https://github.com/mahmood-ghaem/AndroidTutorialSamples_Intermediate/tree/master/MapsClusteringDemo/app/src/main/java/nl/mahmood/mapsclusteringdemo)
