@@ -1,7 +1,4 @@
-![Expandable Animation RecyclerView](https://github.com/mahmood-ghaem/AndroidTutorialSamples_Intermediate/blob/master/ExpandableAnimationRecyclerView/screenshot.gif)
 
-
-### Expandable Animation RecyclerView
 
 ## Android Studio 4.0
 
@@ -19,6 +16,10 @@
 - Set and Call MotionLayout Transition
 	Programmatically
 
-Images and texts are referenced by Wikipedia	
+	> Images and texts are referenced by Wikipedia	
 
-[You can see Java code here...](https://github.com/mahmood-ghaem/AndroidTutorialSamples_Intermediate/tree/master/ExpandableAnimationRecyclerView/app/src/main/java/nl/mahmood/expandableanimationrecyclerview)
+[You can see code here...](https://github.com/mahmood-ghaem/AndroidTutorialSamples_Intermediate/tree/master/ExpandableAnimationRecyclerView)
+
+
+
+![Expandable Animation RecyclerView](https://github.com/mahmood-ghaem/AndroidTutorialSamples_Intermediate/blob/master/ExpandableAnimationRecyclerView/screenshot.gif)
