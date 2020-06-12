@@ -17,6 +17,7 @@
 	Programmatically
 
         > Special thanks for the help of dear master Mostafa Daneshfar
+
 	> Images and texts are referenced by Wikipedia	
 
 [You can see code here...](https://github.com/mahmood-ghaem/AndroidTutorialSamples_Intermediate/tree/master/ExpandableAnimationRecyclerView)
