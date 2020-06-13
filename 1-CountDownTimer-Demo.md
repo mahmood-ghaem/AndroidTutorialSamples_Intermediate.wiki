@@ -36,4 +36,3 @@
 
 [You can see Java code here...](https://github.com/mahmood-ghaem/AndroidTutorialSamples_Intermediate/blob/master/CountDownTimerDemo/app/src/main/java/nl/mahmood/countdowntimerdemo/MainActivity.java)
 
-> Please don't change the folder name (CountDownTimerDemo).
